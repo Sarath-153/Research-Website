@@ -86,39 +86,39 @@ export class HomeComponent {
       image: '/legacy/shared/dst_logo.png',
     },
     {
-      title: 'All India Council for Technical Education (AICTE)',
+      title: 'AICTE',
       image: '/legacy/shared/aicte_logo.png',
     },
     {
-      title: 'National Technical Textiles Mission (NTTM)',
-      image: '/legacy/shared/dst_logo.png',
+      title: 'NTTM',
+      image: '/legacy/shared/nttm_logo.png',
     },
     {
-      title: 'DSIR - SIRO',
-      image: '/legacy/shared/dst_logo.png',
+      title: 'DSIR-SIRO',
+      image: '/legacy/shared/dsir_logo.png',
     },
     {
-      title: 'Board of Research in Nuclear Sciences (BRNS)',
+      title: 'BRNS',
       image: '/legacy/shared/brns_logo.png',
     },
     {
-      title: 'Defence Research and Development Organisation (DRDO)',
+      title: 'DRDO',
       image: '/legacy/shared/drdo_logo.png',
     },
     {
-      title: 'Tamil Nadu State Council for Science and Technology (TNSCST)',
+      title: 'TNSCST',
       image: '/legacy/shared/tnscst_logo.png',
     },
     {
-      title: 'University Grants Commission (UGC)',
+      title: 'UGC',
       image: '/legacy/shared/ugc_logo.png',
     },
     {
-      title: 'Indian Council of Social Science Research (ICSSR)',
+      title: 'ICSSR',
       image: '/legacy/shared/icssr_logo.png',
     },
     {
-      title: 'Indian Science Technology and Engineering facilities Map (I-STEM)',
+      title: 'I-STEM - Catalyst Centre',
       image: '/legacy/shared/istem_logo.png',
     },
   ];
